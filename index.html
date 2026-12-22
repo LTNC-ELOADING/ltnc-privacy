@@ -1,8 +1,62 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Information | LTouch N Connect</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f3f7fb;color:#18324b;font:16px/1.65 Arial,sans-serif}
-header{background:linear-gradient(120deg,#064b91,#0879c8);color:white;padding:28px 18px;border-bottom:6px solid #d8a62b}
-.wrap{max-width:900px;margin:auto;padding:0 16px}nav{background:white;padding:12px}nav .wrap{display:flex;gap:18px;flex-wrap:wrap}
-a{color:#0756a5}nav a{font-weight:bold;text-decoration:none}main{max-width:900px;margin:24px auto;padding:26px;background:white;border-radius:14px}
-h2{color:#0756a5;margin-top:26px}.note{background:#fff8e5;border-left:4px solid #d8a62b;padding:14px;margin:18px 0}
-footer{text-align:center;color:#5d6b78;padding:20px}
-</style></head><body><header><div class="wrap"><h1>LTouch N Connect</h1><p>LTNC ELOADING APP</p></div></header><nav><div class="wrap"><a href="index.html">Home</a><a href="privacy-policy.html">Privacy Policy</a><a href="data-deletion.html">Data Deletion</a></div></nav><main><h1>Privacy Information</h1><p>Welcome to the privacy information pages for the LTNC ELOADING APP, operated as LTouch N Connect.</p><div class="note"><b>Operator review required:</b> This is a starter template. Verify that every statement matches the live app, database, Facebook Login setup, SMS workflow, and business practices before publishing.</div><h2>Privacy information</h2><ul><li><a href="privacy-policy.html">Read the Privacy Policy</a></li><li><a href="data-deletion.html">Request deletion of your data</a></li></ul><h2>Contact</h2><p>For privacy questions or deletion requests, email <a href="mailto:ltnceloading@gmail.com">ltnceloading@gmail.com</a>.</p></main><footer>© LTouch N Connect · <a href="mailto:ltnceloading@gmail.com">ltnceloading@gmail.com</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102c59"><meta name="description" content="LTouch N Connect Eloading Business System">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>LTNC ELOADING APP</title>
+</head>
+<body>
+<div id="app">
+  <section id="auth" class="auth-wrap">
+    <div class="auth-card">
+      <img class="brand-banner" src="assets/ltnc-logo-banner.jpg" alt="LTNC LTouch N Connect logo"><h1 id="authHeading">Welcome back!</h1><p class="gold-text" id="authSubheading">Sign In</p>
+      <div class="tabs"><button class="tab active" data-auth="login">Login</button><button class="tab" data-auth="signup">Sign Up</button></div>
+      <form id="loginForm" class="auth-form">
+        <label>Mobile number<input id="loginPhone" inputmode="tel" placeholder="09XXXXXXXXX" required></label>
+        <label>Password<input id="loginPass" type="password" placeholder="Password" required></label>
+        <button class="primary full">LOGIN</button>
+        <button type="button" class="facebook full" id="facebookBtn">Continue using Facebook</button>
+        <p class="hint">Demo account: <b>09067071745</b> / <b>1234</b></p>
+      </form>
+      <form id="signupForm" class="auth-form hidden">
+        <label>Full name<input id="suName" required placeholder="Full name"></label>
+        <label>Mobile number<input id="suPhone" inputmode="tel" required placeholder="09XXXXXXXXX"></label>
+        <label>Password<input id="suPass" type="password" minlength="4" required placeholder="Create password"></label>
+        <label>Confirm Password<input id="suConfirm" type="password" minlength="4" required placeholder="Confirm password"></label>
+        <button class="primary full">Sign Up</button>
+        <div class="or-divider">or</div>
+        <button type="button" class="facebook full" id="facebookSignupBtn">Continue with Facebook</button>
+        <p class="hint">New accounts are created as pending RETAILER demo accounts.</p>
+      </form>
+      <p class="watermark">Developed by LPM</p>
+    </div>
+  </section>
+  <section id="shell" class="hidden">
+    <header class="topbar"><button class="menu-btn" id="menuToggle">☰</button><img class="topbar-logo" src="assets/ltnc-logo-banner.jpg" alt="LTNC LTouch N Connect"><div class="topbar-user"><small id="topUser">Eloading System</small></div><button class="logout" id="logoutBtn">Logout</button></header>
+    <aside id="sidebar" class="sidebar">
+      <div class="side-brand"><div class="brand-mark small">L</div><div><b>LTNC APP</b><small id="sideRole">USER</small></div></div>
+      <nav id="nav">
+        <button data-page="dashboard" class="nav-item active">▦ Dashboard</button>
+        <button data-page="load" class="nav-item">↗ Load & Promo</button>
+        <button data-page="cable" class="nav-item">▣ TV/Cable</button>
+        <button data-page="transfer" class="nav-item">⇄ Transfer & Funds</button>
+        <button data-page="activation" class="nav-item">＋ All SIM Activation</button>
+        <button data-page="levelup" class="nav-item">★ Level Up</button>
+        <button data-page="history" class="nav-item">◷ Transaction History</button>
+        <button data-page="receipt" class="nav-item">▤ Printer / Receipt</button>
+        <button data-page="admin" class="nav-item owner-only">⚙ Admin Panel</button>
+        <button data-page="settings" class="nav-item">♙ Settings</button>
+      </nav>
+      <div class="watermark side-watermark">Developed by LPM</div>
+    </aside>
+    <main class="main" id="main">
+      <div class="welcome"><div><p class="eyebrow" id="today"></p><h2 id="greeting">Dashboard</h2><p class="muted" id="userLine"></p></div><span class="role-pill" id="rolePill">RETAILER</span></div>
+      <div id="pageContent"></div>
+      <footer>LTNC ELOADING APP <span>Developed by LPM</span></footer>
+    </main>
+  </section>
+</div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>

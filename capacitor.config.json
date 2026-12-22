@@ -1,0 +1,6 @@
+{
+  "appId": "com.ltouchconnect.eloading",
+  "appName": "LTNC ELOADING APP",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

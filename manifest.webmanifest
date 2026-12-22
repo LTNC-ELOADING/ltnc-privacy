@@ -1,0 +1,10 @@
+{
+  "name": "LTNC ELOADING APP",
+  "short_name": "LTNC App",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#102c59",
+  "description": "LTouch N Connect Eloading Business System",
+  "icons": []
+}
